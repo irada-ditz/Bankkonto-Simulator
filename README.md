@@ -16,3 +16,4 @@ Konten und Transaktionen werden lokal in einer SQLite-Datenbank gespeichert.
 ## Start
 ```bash
 python main.py
+# Bankkonto-Simulator
